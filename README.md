@@ -6,12 +6,12 @@
 <p align="center">
   <a href="https://armenjeddi.github.io/memryoshka/"><img src="https://img.shields.io/badge/website-armenjeddi.github.io%2Fmemryoshka-7E57C2?logo=googlechrome&logoColor=white" alt="Project page"></a>
   <a href="https://github.com/armenjeddi/memryoshka"><img src="https://img.shields.io/badge/code-github.com%2Farmenjeddi%2Fmemryoshka-24292F?logo=github&logoColor=white" alt="Code"></a>
-  <img src="https://img.shields.io/badge/paper-coming%20soon-lightgrey" alt="Paper: coming soon">
+  <a href="https://arxiv.org/abs/2611.35456"><img src="https://img.shields.io/badge/arXiv-2611.35456-b31b1b?logo=arxiv&logoColor=white" alt="arXiv 2611.35456"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
 
 This repository provides the code for Memryoshka, a training-free memory for streaming vision-language models (VLMs).
-It is based on our paper *Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs* (coming soon). The project page
+It is based on our paper [*Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs*](https://arxiv.org/abs/2611.35456). The project page
 is at [armenjeddi.github.io/memryoshka](https://armenjeddi.github.io/memryoshka/).
 
 A VLM that watches a long stream has to store what it sees before anyone asks a question, in a memory of fixed size.
@@ -240,13 +240,13 @@ $ pytest          # CPU only, about 10 seconds
 ## Citation
 
 ```bibtex
-@misc{jeddi2026memryoshka,
-  title  = {Memryoshka: Adaptive-Fidelity Video Memory for Streaming {VLMs}},
-  author = {Jeddi, Ahmadreza and Zhang, Enming and Gerigk, Jasper and Chandhok, Shivam and
-            Nasr Azadani, Mozhgan and Karaimer, Hakki Can and Liu, Yize and Sigal, Leonid and
-            Gilitschenski, Igor and Derpanis, Konstantinos G. and Pavone, Marco and Taati, Babak},
-  year   = {2026},
-  url    = {https://armenjeddi.github.io/memryoshka/}
+@article{jeddi2026memryoshka,
+  title   = {Memryoshka: Adaptive-Fidelity Video Memory for Streaming {VLMs}},
+  author  = {Jeddi, Ahmadreza and Zhang, Enming and Gerigk, Jasper and Chandhok, Shivam and
+             Nasr Azadani, Mozhgan and Karaimer, Hakki Can and Liu, Yize and Sigal, Leonid and
+             Gilitschenski, Igor and Derpanis, Konstantinos G. and Pavone, Marco and Taati, Babak},
+  journal = {arXiv preprint arXiv:2611.35456},
+  year    = {2026}
 }
 ```
 
