@@ -51,19 +51,19 @@ window.SITE = {
   venue: "",
 
   links: {
-    paper: "",               // arXiv abstract page, e.g. "https://arxiv.org/abs/26xx.xxxxx"
+    paper: "https://arxiv.org/abs/2611.35456",   // arXiv abstract page
     code: "https://github.com/armenjeddi/memryoshka",   // GitHub repository (code on main; this page is on gh-pages)
     data: ""                 // optional: Hugging Face page for the PCA basis or memories
   },
 
-  // Until the paper is on arXiv this cites the project page. Replace it with the arXiv BibTeX once the paper is posted.
-  bibtex: `@misc{jeddi2026memryoshka,
-  title  = {Memryoshka: Adaptive-Fidelity Video Memory for Streaming {VLMs}},
-  author = {Jeddi, Ahmadreza and Zhang, Enming and Gerigk, Jasper and Chandhok, Shivam and
-            Nasr Azadani, Mozhgan and Karaimer, Hakki Can and Liu, Yize and Sigal, Leonid and
-            Gilitschenski, Igor and Derpanis, Konstantinos G. and Pavone, Marco and Taati, Babak},
-  year   = {2026},
-  url    = {https://armenjeddi.github.io/memryoshka/}
+  // The arXiv entry (2611.35456, posted 26 Nov 2026).
+  bibtex: `@article{jeddi2026memryoshka,
+  title   = {Memryoshka: Adaptive-Fidelity Video Memory for Streaming {VLMs}},
+  author  = {Jeddi, Ahmadreza and Zhang, Enming and Gerigk, Jasper and Chandhok, Shivam and
+             Nasr Azadani, Mozhgan and Karaimer, Hakki Can and Liu, Yize and Sigal, Leonid and
+             Gilitschenski, Igor and Derpanis, Konstantinos G. and Pavone, Marco and Taati, Babak},
+  journal = {arXiv preprint arXiv:2611.35456},
+  year    = {2026}
 }`,
 
   // Traffic is tracked by the Google Tag Manager container GTM-53S8XPG3, whose snippet is in index.html (top of

@@ -1,7 +1,7 @@
 # Memryoshka project page
 
-The project page for **Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs**, at
-https://armenjeddi.github.io/memryoshka/.
+The project page for **Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs**
+([arXiv 2611.35456](https://arxiv.org/abs/2611.35456)), at https://armenjeddi.github.io/memryoshka/.
 
 It is a static page: plain HTML, CSS and JavaScript, with no build step and no framework. The data behind the figures
 are JavaScript files in `assets/data/`, so the page also works when `index.html` is opened straight from disk.
